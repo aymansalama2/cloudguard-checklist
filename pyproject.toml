@@ -1,0 +1,8 @@
+[project]
+name = "cloudguard-checklist"
+version = "0.1.0"
+description = "Offline weighted cloud-security control evaluator"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["."]

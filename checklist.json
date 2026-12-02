@@ -1,0 +1,9 @@
+{
+  "name": "Starter cloud review",
+  "controls": [
+    {"id": "IAM-01", "title": "MFA for privileged identities", "status": "pass", "weight": 3},
+    {"id": "LOG-01", "title": "Central audit logging", "status": "fail", "weight": 2, "owner": "platform", "recommendation": "Route admin and data-plane logs to a protected sink."},
+    {"id": "NET-01", "title": "Private data-plane endpoints", "status": "unknown", "weight": 2, "owner": "network"},
+    {"id": "KEY-01", "title": "Key rotation evidence", "status": "pass", "weight": 1}
+  ]
+}
